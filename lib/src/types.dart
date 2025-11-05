@@ -1,6 +1,7 @@
 import 'dart:convert';
 
-import 'package:deepseek/src/utils.dart';
+import 'package:deepseek_community/src/utils.dart';
+
 
 /// The available models
 enum Models {

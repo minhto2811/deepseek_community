@@ -1,7 +1,8 @@
 import 'dart:convert';
 
-import 'package:deepseek/src/types.dart';
 import 'package:http/http.dart' as http;
+
+import '../deepseek.dart';
 
 /// The DeepSeek client
 class DeepSeek {

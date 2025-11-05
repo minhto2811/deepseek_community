@@ -1,4 +1,4 @@
-import 'package:deepseek/deepseek.dart';
+import 'package:deepseek_community/deepseek.dart';
 import 'package:test/test.dart';
 import 'package:dotenv/dotenv.dart';
 
